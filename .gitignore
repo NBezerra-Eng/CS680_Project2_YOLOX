@@ -1,0 +1,50 @@
+# CLion, macOS, and machine-specific CMake settings
+/.idea/
+/.run/
+.DS_Store
+/CMakeUserPresets.json
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+
+# Local Python setup and caches. Track the dependency declaration.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+# Large inputs and generated runs. Tiny test fixtures can live under tests/.
+/data/
+/datasets/
+/models/
+/runs/
+/output/
+/outputs/
+*.onnx
+*.pth
+*.pt
+
+# Shared SSD folders (match real folders on the iMac and symlinks in a clone).
+/docs
+/results
+/submission
+
+# Keep stray coursework exports out of Git as well.
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.key
+*.pages
+*.zip
+CS680_Project2_Codex_Handout.md
+/.cs680-ssd-root
+/.cs680-ssd-root.*
