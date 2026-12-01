@@ -19,3 +19,12 @@ if(BUILD_TESTING)
     set_tests_properties(reader_missing PROPERTIES WILL_FAIL TRUE)
     add_test(NAME shared_setup COMMAND bash "${CMAKE_CURRENT_SOURCE_DIR}/tests/setup.sh")
 endif()
+
+find_package(libzip CONFIG REQUIRED)
+add_executable(driveseg_census census.cpp)
+target_link_libraries(driveseg_census PRIVATE opencv_imgcodecs libzip::zip)
+if(BUILD_TESTING)
+    find_package(Python3 REQUIRED COMPONENTS Interpreter)
+    add_test(NAME census_pairs COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/census.py"
+        "$<TARGET_FILE:driveseg_census>")
+endif()
