@@ -4,10 +4,6 @@
 #include <opencv2/imgcodecs.hpp>
 
 int main(int argc, char* argv[]) {
-    if (argc == 1) {
-        std::cout << "Hello, World!" << std::endl;
-        return 0;
-    }
     if (argc != 3 || std::string_view(argv[1]) != "--read-image") {
         std::cerr << "Usage: " << argv[0] << " --read-image FILE\n";
         return 2;
