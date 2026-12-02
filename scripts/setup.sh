@@ -12,9 +12,9 @@ if [ "$#" -eq 1 ]; then
 elif [ -f "$setting" ]; then
     IFS= read -r root < "$setting" || fail "Cannot read mount path from $setting"
 else
-    root=/Volumes/SkynetSSD
+    fail "First setup requires a storage root: $0 PATH_TO_STORAGE_ROOT"
 fi
-[ -d "$root" ] || fail "SSD root unavailable: $root. Mount the share in Finder. Local build and fixture tests work offline."
+[ -d "$root" ] || fail "SSD root unavailable: $root. Local build and fixture tests work offline."
 root=$(cd -- "$root" && pwd -P)
 shared=$root/Repos/CS680_Project2_YOLOX
 links=()

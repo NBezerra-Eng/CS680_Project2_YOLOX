@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="190" viewBox="0 0 720 190" role="img" aria-labelledby="title desc">
+<title id="title">Class reported in MIT-positive frames</title>
+<desc id="desc">Vehicle 99.02 percent. Pedestrian 88.67 percent. Both bars use the same zero to one hundred percent scale.</desc>
+<rect width="720" height="190" fill="#fafafa"/>
+<g font-family="Arial,sans-serif" fill="#182c36">
+<text x="20" y="34" font-size="22" font-weight="bold">Class reported in MIT-positive frames</text>
+<g font-size="18"><text x="20" y="82">Vehicle</text><text x="20" y="131">Pedestrian</text></g>
+<g fill="#dce4e6"><rect x="135" y="62" width="460" height="25"/><rect x="135" y="111" width="460" height="25"/></g>
+<rect x="135" y="62" width="455.49" height="25" fill="#12635c"/><rect x="135" y="111" width="407.88" height="25" fill="#365993"/>
+<g font-size="19" font-weight="bold"><text x="612" y="82">99.02%</text><text x="612" y="131">88.67%</text></g>
+<g font-size="15"><text x="135" y="164">0%</text><text x="595" y="164" text-anchor="end">100%</text></g></g></svg>
